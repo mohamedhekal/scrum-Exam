@@ -1,0 +1,54 @@
+{
+  "product_backlog": [
+    {
+      "title": "User Authentication",
+      "body": "## User Story\nAs a **user**, I need **to log in to my account**, so that **I can access my personal dashboard**.\n\n## Acceptance Criteria\n```gherkin\nGiven I am on the login page\nWhen I enter valid credentials and click login\nThen I should be redirected to the dashboard\n```\n\n## Story Points: 5\n## Labels: feature, enhancement",
+      "labels": [
+        "feature",
+        "enhancement"
+      ],
+      "milestone": null
+    },
+    {
+      "title": "User Registration",
+      "body": "## User Story\nAs a **new user**, I need **to create an account**, so that **I can access the application**.\n\n## Acceptance Criteria\n```gherkin\nGiven I am on the registration page\nWhen I fill in valid information and submit\nThen my account should be created and I should be logged in\n```\n\n## Story Points: 8\n## Labels: feature, enhancement",
+      "labels": [
+        "feature",
+        "enhancement"
+      ],
+      "milestone": null
+    }
+  ],
+  "sprint_backlog": [
+    {
+      "title": "Implement Login API",
+      "body": "## User Story\nAs a **developer**, I need **to implement the login API endpoint**, so that **users can authenticate**.\n\n## Acceptance Criteria\n```gherkin\nGiven a user submits login credentials\nWhen the credentials are valid\nThen return a JWT token\n```\n\n## Story Points: 3\n## Labels: feature, backend\n## Milestone: Sprint 1",
+      "labels": [
+        "feature",
+        "backend"
+      ],
+      "milestone": "Sprint 1",
+      "assignee": "mohamedhekal"
+    }
+  ],
+  "technical_debt": [
+    {
+      "title": "Refactor Authentication Module (Requirement 9)",
+      "body": "## User Story\nAs a **developer**, I need **to refactor the authentication module**, so that **the code is more maintainable**.\n\n## Acceptance Criteria\n```gherkin\nGiven the current authentication code\nWhen I refactor it\nThen it should maintain all existing functionality\n```\n\n## Story Points: 5\n## Labels: technical-debt, refactor",
+      "labels": [
+        "technical-debt",
+        "refactor"
+      ],
+      "milestone": null
+    },
+    {
+      "title": "Update Dependencies (Requirement 10)",
+      "body": "## User Story\nAs a **developer**, I need **to update outdated dependencies**, so that **the application is secure**.\n\n## Acceptance Criteria\n```gherkin\nGiven outdated dependencies exist\nWhen I update them\nThen all tests should pass\n```\n\n## Story Points: 3\n## Labels: technical-debt, maintenance",
+      "labels": [
+        "technical-debt",
+        "maintenance"
+      ],
+      "milestone": null
+    }
+  ]
+}
